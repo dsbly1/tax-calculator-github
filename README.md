@@ -37,7 +37,6 @@ A simple, interactive US federal income tax calculator based on 2023 tax bracket
 ```bash
 git clone https://github.com/dsbly1/tax-calculator-github.git
 cd tax-calculator-github
-# Open index.html in your browser — no build step needed
 open index.html
 ```
 
